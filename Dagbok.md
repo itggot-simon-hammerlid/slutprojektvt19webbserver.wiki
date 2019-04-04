@@ -6,15 +6,15 @@
 
 # **Vad har du gjort?**
 
-## Fixat databas och lagt grunden för projektet
+Fixat databas och lagt grunden för projektet
 
 # **Vilka problem jag hade:**
 
-## ...
+...
 
 # **Vad jag ska göra nästa gång:**  
 
-## Börja fixa hur replies och taggar skall fungera
+Börja fixa hur replies och taggar skall fungera
 
 # **Datum:** 
 
