@@ -1,4 +1,19 @@
 
+# **Datum:** 
+
+2019-04-04
+
+# **Vad har du gjort?**
+
+Jag har gjort ER diagram, gjort min projektplan samt skrivit lite kod så att det skall vara möjlig att se skribenter.
+
+# **Vilka problem jag hade:**
+
+Visste inte riktigt hur ER diagram skulle se ut från början
+
+# **Vad jag ska göra nästa gång:**  
+
+Nästa gång skall jag fixa min struktur och lägga funktioner i functions mappen.
 
 # **Datum:** 
 
