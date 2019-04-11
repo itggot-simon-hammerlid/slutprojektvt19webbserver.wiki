@@ -1,6 +1,22 @@
 
 # **Datum:** 
 
+2019-04-11
+
+# **Vad har du gjort?**
+
+Börjat fixa mappstruktur
+
+# **Vilka problem jag hade:**
+
+Visste inte hur jag skulle göra
+
+# **Vad jag ska göra nästa gång:**  
+
+Försöka fixa bra mappstruktur
+
+# **Datum:** 
+
 2019-04-04
 
 # **Vad har du gjort?**
