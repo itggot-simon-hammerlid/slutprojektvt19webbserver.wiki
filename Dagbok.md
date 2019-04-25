@@ -1,3 +1,18 @@
+# **Datum:** 
+
+2019-04-25
+
+# **Vad har du gjort?**
+
+Idag har jag fixat min mappstruktur för min login-funktion. Jag har också infört tags samt gjort en sida som länkar till de olika tags-en. Tags-en är något som delar in posts i olika kategorier. Utöver det har jag också börjat med att lägga till möjligheten att redigera inlägg. Försökte fixa så att författare av inlägg visas rätt.
+
+# **Vilka problem jag hade:**
+
+I början funkade inte login för att min if funktion hade ett logiskt fel. Vem som helst kan redigera inlägg, inte bara den som gjort inläggen. Min taggsida är inte tillgänglig just nu heller.
+
+# **Vad jag ska göra nästa gång:**  
+
+Nästa gång skall jag fixa min tagsida, redigerings funktionen och att författare visas på inlägg.
 
 # **Datum:** 
 
