@@ -1,5 +1,21 @@
 # **Datum:** 
 
+2019-05-02
+
+# **Vad har du gjort?**
+
+Idag har jag börjat fixa mappstruktur för mina post funktioner. Jag har också fixat min alter funktion så att jag kan ändra tags. Har fixat alter funktionen utöver det så att den faktiskt funkar dessutom. 
+
+# **Vilka problem jag hade:**
+
+Min alter redirectade fel. Min sida kraschade när jag försökte ändra och redigera filer när jag inte var inloggad.
+
+# **Vad jag ska göra nästa gång:**  
+
+Fixa min taglista och fixa till det sista problemet med alter funktionen. Bli klar med att fixa mvc struktur.
+
+# **Datum:** 
+
 2019-04-25
 
 # **Vad har du gjort?**
