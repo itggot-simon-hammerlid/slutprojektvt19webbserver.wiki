@@ -1,5 +1,21 @@
 # **Datum:** 
 
+2019-05-09
+
+# **Vad har du gjort?**
+
+Jag har dokumenterat i app.rb filen och laddat ner git
+
+# **Vilka problem jag hade:**
+
+I början visste jag inte hur man skulle göra om en get funktion inte använde params. Jag gjorde också fel i början med hur jag "refererade" till var funktionen låg, då jag inte skrev see efter @. Visste heller inte i början om jag skulle skriva params id eller om jag skulle skriva namnet saken har i databasen.
+
+# **Vad jag ska göra nästa gång:**  
+
+Fixa model och dokumentera klart
+
+# **Datum:** 
+
 2019-05-02
 
 # **Vad har du gjort?**
