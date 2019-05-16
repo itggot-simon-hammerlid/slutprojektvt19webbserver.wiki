@@ -1,5 +1,21 @@
 # **Datum:** 
 
+2019-05-16
+
+# **Vad har du gjort?**
+
+Idag har jag fixat validering för inloggning och registrering. Jag har också dokumenterat klart min app.rb. Utöver detta höll jag ett betygsamtal med David. Jag har också fixat ett antal funktion namn så att det är enklare för andra att förstå vad de gör. Tog bort redirect från en funktion i min module. Lade till att någon måste skriva in något i username och password i login och register.
+
+# **Vilka problem jag hade:**
+
+Jag visste från början inte hur jag skulle validera, glömde att skicka in en input i en funktion i min module när jag tog bort redirect.
+
+# **Vad jag ska göra nästa gång:**  
+
+Jag måste fixa ett par till valideringar, t.ex så går det att komma till en sida som står att man är inloggad även om man inte är det. Måste dokumentera klart.
+
+# **Datum:** 
+
 2019-05-09
 
 # **Vad har du gjort?**
