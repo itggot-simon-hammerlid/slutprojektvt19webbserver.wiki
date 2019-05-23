@@ -1,5 +1,22 @@
 # **Datum:** 
 
+2019-05-23
+
+# **Vad har du gjort?**
+
+Jag har fixat klart min validering. Jag fixade så att det går inte att gå in på inloggad sidan genom att söka till den om man ej är inloggad. Jag har också lagt till felmeddelande på min login sida samt på min "inloggad" sida. Jag fixade module/ model för att fixa min mappstruktur och sedan fixade jag så att det stod model vid @see. Jag gjorde också klart min dokumentering för mina DoTings funktioner. Jag bytte också namn på min "inloggad" sida så att det skall vara enklare att förstå vad den är.
+
+# **Vilka problem jag hade:**
+
+Jag visste inte hur jag skulle fixa module/model i början. 
+
+# **Vad jag ska göra nästa gång:**  
+
+Dokumentera klart och en slutgiltig borttagning och sånt som ligger kvar som inte behövs
+
+
+# **Datum:** 
+
 2019-05-16
 
 # **Vad har du gjort?**
